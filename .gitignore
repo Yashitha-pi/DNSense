@@ -1,0 +1,19 @@
+# Maven build output & compiled .class / .jar files
+target/
+
+# Runtime SQLite database files (auto-created on startup)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/exported_blocklist.txt
+
+# Runtime log files
+logs/
+
+# VS Code & IDE local settings
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
