@@ -1,0 +1,6 @@
+# DNSense Sample Allowlist
+google.com
+cloudflare.com
+github.com
+wikipedia.org
+safe.ads.example.com

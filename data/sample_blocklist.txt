@@ -1,0 +1,7 @@
+# DNSense Sample Blocklist (Educational / Testing)
+ads.example.com
+doubleclick.net
+tracking.example.org
+telemetry.example.net
+malware-test.invalid
+phishing-demo.test
